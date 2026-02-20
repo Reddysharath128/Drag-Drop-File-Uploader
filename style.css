@@ -1,0 +1,63 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.upload-container {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 16px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.drop-area {
+  border: 2px dashed #38bdf8;
+  padding: 30px;
+  border-radius: 12px;
+  margin: 20px 0;
+  transition: 0.3s;
+}
+
+.drop-area.dragover {
+  background: rgba(56,189,248,0.2);
+  border-color: #22c55e;
+}
+
+.drop-area button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #22c55e;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.file-list {
+  margin-top: 15px;
+  text-align: left;
+}
+
+.file-item {
+  background: rgba(255,255,255,0.1);
+  padding: 8px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  font-size: 14px;
+}
